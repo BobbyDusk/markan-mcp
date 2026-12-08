@@ -78,11 +78,18 @@ or add `"mcpServers": { "markan": { "httpUrl": "https://api.markan.games/mcp" } 
 
 **Mistral Le Chat:** Connectors → Add connector → Custom MCP connector → URL above (no authentication).
 
+## Skill
+
+[`skills/reference-games/SKILL.md`](skills/reference-games/SKILL.md) is the same workflow as the `reference_analysis`
+prompt, as an agent skill (for Claude Code, Codex and other clients that load skills): describe your game, get
+comparable Steam games with sales estimates, and end with a `Steam IDs: …` line for the Markan add-in.
+
 ## Files
 
 - [`server.json`](server.json): the entry in the official MCP Registry.
 - [`.mcp.json`](.mcp.json): config for Cursor and other clients that read it.
 - [`gemini-extension.json`](gemini-extension.json): Gemini CLI extension manifest.
+- [`llms-install.md`](llms-install.md): install notes for AI coding assistants (Cline).
 
 ## License
 
