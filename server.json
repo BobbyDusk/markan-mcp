@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "games.markan/markan",
+  "title": "Markan: Steam market data",
+  "description": "Steam game data and sales estimates for indie game market research. Free, no account.",
+  "version": "1.4.0",
+  "websiteUrl": "https://markan.games/developers",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.markan.games/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://markan.games/icon_128.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "128x128"
+      ]
+    },
+    {
+      "src": "https://markan.games/icon_300.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "300x300"
+      ]
+    }
+  ]
+}

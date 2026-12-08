@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "markan": {
+      "type": "http",
+      "url": "https://api.markan.games/mcp"
+    }
+  }
+}
