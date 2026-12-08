@@ -1,0 +1,11 @@
+{
+  "name": "markan-mcp",
+  "version": "1.4.0",
+  "private": true,
+  "description": "Steam game data and sales estimates for indie game market research: find similar Steam games, compare reviews and prices, and estimate lifetime sales and revenue. Remote MCP server, no account.",
+  "homepage": "https://markan.games/developers/",
+  "repository": "github:BobbyDusk/markan-mcp",
+  "author": "Edge of Dusk (https://markan.games)",
+  "license": "MIT",
+  "keywords": ["mcp", "steam", "gamedev", "indie-games", "market-research"]
+}
