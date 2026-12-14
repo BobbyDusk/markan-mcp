@@ -27,8 +27,9 @@ This repository holds only the configuration and documentation for the hosted se
 |---|---|
 | `find_games` | Games by Steam tags, price, release date and number of reviews |
 | `search_games` | Games and DLC by title or Steam ID |
-| `get_games` | Details for up to 50 games: reviews, price, tags, release date, developers, publishers, the stores selling it, players who also play it, official merch |
+| `get_games` | Details for up to 50 games: reviews, price, tags, release date, developers, publishers, the stores selling it, players who also play it, official merch, and sales figures the developer, publisher or press reported |
 | `estimate_sales` | Lifetime sales and net revenue (low/medium/high) from Markan's sales model, calibrated on real sales figures, plus the simpler estimate the spreadsheet add-ins use |
+| `revenue_breakdown` | Where a Steam game's money goes, step by step: regional prices and discounts, sales tax, refunds, Steam's tiered cut, engine royalty, a publisher deal with recoup and withholding tax, down to what reaches the developer |
 
 Prompt: **`reference_analysis`** walks you through picking reference games for your own game and ends with a
 `Steam IDs: …` line you can paste into the Markan add-in for Google Sheets or Excel to build a full analysis sheet.
