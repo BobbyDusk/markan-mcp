@@ -1,6 +1,6 @@
 {
   "name": "markan-mcp",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "private": true,
   "description": "Steam game data and sales estimates for indie game market research: find similar Steam games, compare reviews and prices, and estimate lifetime sales and revenue. Remote MCP server, no account.",
   "homepage": "https://markan.games/developers/",

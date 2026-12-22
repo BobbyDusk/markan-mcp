@@ -1,6 +1,6 @@
 {
   "name": "markan",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "description": "Steam game data and sales estimates for indie game market research. Free, no account.",
   "mcpServers": {
     "markan": {

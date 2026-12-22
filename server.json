@@ -3,7 +3,7 @@
   "name": "games.markan/markan",
   "title": "Markan: Steam market data",
   "description": "Steam game data and sales estimates for indie game market research. Free, no account.",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "websiteUrl": "https://markan.games/developers",
   "remotes": [
     {
